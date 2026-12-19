@@ -8,9 +8,10 @@ Completed as part of my Bachelor of Interdisciplinary Studies at Arizona State U
 ## Research Question
 How is access to healthy food related to income levels and health outcomes across communities in the United States?
 
-## Final Report
+## Project Deliverables
 
-[View the Complete Research Report (PDF)](final-report.pdf)
+- [Complete Research Report (PDF)](final-report.pdf)
+- [Analysis Workbook (Excel)](food-access-analysis.xlsx)
 
 ## Tools and Skills
 - Microsoft Excel
