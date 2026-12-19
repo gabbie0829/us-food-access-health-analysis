@@ -52,6 +52,23 @@ How is access to healthy food related to income levels and health outcomes acros
 ## Limitations
 The analysis uses aggregated census tract and state-level data. The USDA measure reflects distance to SNAP-authorized retailers rather than directly measuring food quality or affordability. The findings represent associations and do not establish causation.
 
+## Data Visualizations
+
+### Health Outcomes by Food Access Status
+![Health Outcomes](health-outcomes.png)
+
+### Urban and Rural Food Access Rates
+![Urban and Rural Food Access](urban-rural-access.png)
+
+### Geographic Areas with the Highest Low Food Access Rates
+![State Food Access](state-food-access.png)
+
+### Relationship Between Poverty and Low Food Access
+![Poverty Correlation](poverty-correlation.png)
+
+### Relationship Between Median Family Income and Low Food Access
+![Income Correlation](income-correlation.png)
+
 ## Author
 Gabriella Nieves
 
